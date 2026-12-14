@@ -1,13 +1,14 @@
+
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "MI K-TECISMO",
-  "orientation": "any",
-  "scope": "/",
+  "id": "/k-tecismo-/",
+  "name": "Mi K-TECISMO",
   "short_name": "K-TECISMO",
-  "start_url": "/",
-  "theme_color": "#1764a7",
-  "id": "/k-tecismo-app",
-  "description": "aprender la fe católica de manera interactiva"
+  "description": "Aprender la fe católica de manera interactiva",
+  "start_url": "/k-tecismo-/",
+  "scope": "/k-tecismo-/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "ltr",
+  "background_color": "#DCEBFA",
+  "theme_color": "#1764A7"
 }
